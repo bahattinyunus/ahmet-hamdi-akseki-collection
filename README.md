@@ -4,6 +4,9 @@
 
 # ahmet-hamdi-akseki-derlemesi
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Status: Active](https://img.shields.io/badge/Status-Active-success.svg)]()
 [![Documentation: Turkish](https://img.shields.io/badge/Docs-Turkish-red.svg)]()
